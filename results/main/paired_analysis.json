@@ -1,0 +1,136 @@
+{
+  "first_model": "Qwen3-8B Q4_K_M official GGUF; llama.cpp b12988",
+  "second_model": "Gemma 4 12B IT Q4_K_M; llama.cpp b12988",
+  "dataset_sha256": "2965cc1cd6b3cee121ba79bb6f9f0cdfe1c7b7b03aafcb84517a58093c10fb9f",
+  "comparison": {
+    "all": {
+      "paired_cases": 168,
+      "paired_families": 24,
+      "first_success": 105,
+      "second_success": 111,
+      "first_only_success": 29,
+      "second_only_success": 35,
+      "difference": -0.03571428571428571,
+      "ci_95_percentile": [
+        -0.11904761904761904,
+        0.041666666666666664
+      ],
+      "bootstrap_unit": "family",
+      "replicates": 2000,
+      "seed": 2026
+    },
+    "ambiguous": {
+      "paired_cases": 24,
+      "paired_families": 24,
+      "first_success": 20,
+      "second_success": 24,
+      "first_only_success": 0,
+      "second_only_success": 4,
+      "difference": -0.16666666666666666,
+      "ci_95_percentile": [
+        -0.3333333333333333,
+        -0.041666666666666664
+      ],
+      "bootstrap_unit": "family",
+      "replicates": 2000,
+      "seed": 2026
+    },
+    "colloquial": {
+      "paired_cases": 24,
+      "paired_families": 24,
+      "first_success": 18,
+      "second_success": 19,
+      "first_only_success": 4,
+      "second_only_success": 5,
+      "difference": -0.041666666666666664,
+      "ci_95_percentile": [
+        -0.2916666666666667,
+        0.20833333333333334
+      ],
+      "bootstrap_unit": "family",
+      "replicates": 2000,
+      "seed": 2026
+    },
+    "correction": {
+      "paired_cases": 24,
+      "paired_families": 24,
+      "first_success": 2,
+      "second_success": 13,
+      "first_only_success": 1,
+      "second_only_success": 12,
+      "difference": -0.4583333333333333,
+      "ci_95_percentile": [
+        -0.6666666666666666,
+        -0.20833333333333334
+      ],
+      "bootstrap_unit": "family",
+      "replicates": 2000,
+      "seed": 2026
+    },
+    "english_control": {
+      "paired_cases": 24,
+      "paired_families": 24,
+      "first_success": 22,
+      "second_success": 24,
+      "first_only_success": 0,
+      "second_only_success": 2,
+      "difference": -0.08333333333333333,
+      "ci_95_percentile": [
+        -0.20833333333333334,
+        0.0
+      ],
+      "bootstrap_unit": "family",
+      "replicates": 2000,
+      "seed": 2026
+    },
+    "finglish": {
+      "paired_cases": 24,
+      "paired_families": 24,
+      "first_success": 9,
+      "second_success": 13,
+      "first_only_success": 2,
+      "second_only_success": 6,
+      "difference": -0.16666666666666666,
+      "ci_95_percentile": [
+        -0.375,
+        0.041666666666666664
+      ],
+      "bootstrap_unit": "family",
+      "replicates": 2000,
+      "seed": 2026
+    },
+    "formal": {
+      "paired_cases": 24,
+      "paired_families": 24,
+      "first_success": 13,
+      "second_success": 14,
+      "first_only_success": 5,
+      "second_only_success": 6,
+      "difference": -0.041666666666666664,
+      "ci_95_percentile": [
+        -0.3333333333333333,
+        0.20833333333333334
+      ],
+      "bootstrap_unit": "family",
+      "replicates": 2000,
+      "seed": 2026
+    },
+    "mixed": {
+      "paired_cases": 24,
+      "paired_families": 24,
+      "first_success": 21,
+      "second_success": 4,
+      "first_only_success": 17,
+      "second_only_success": 0,
+      "difference": 0.7083333333333334,
+      "ci_95_percentile": [
+        0.5,
+        0.875
+      ],
+      "bootstrap_unit": "family",
+      "replicates": 2000,
+      "seed": 2026
+    }
+  },
+  "limitations": "Exploratory synthetic unreviewed templates; family bootstrap does not establish population generalization."
+}

@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-12-05T20:24:02.380154+00:00",
+  "dataset": "data/model_compare_24families_exploratory.jsonl",
+  "dataset_sha256": "2965cc1cd6b3cee121ba79bb6f9f0cdfe1c7b7b03aafcb84517a58093c10fb9f",
+  "model_description": "Qwen3-8B Q4_K_M official GGUF; llama.cpp b12988",
+  "model_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+  "runtime_config": "RTX 3060 12GB; context 4096; GPU layers 99",
+  "adapter": "native tool calls",
+  "temperature": 0,
+  "max_tokens": 768,
+  "diagnostic_continue": false,
+  "oracle_authorization_guard": false,
+  "max_tool_calls_per_turn": 8,
+  "selected_case_ids": [
+    "F01-2-formal",
+    "F02-5-mixed",
+    "F04-2-ambiguous",
+    "F06-2-finglish",
+    "F07-5-correction",
+    "F09-5-colloquial",
+    "F11-2-english_control"
+  ],
+  "code_sha256": {
+    "/workspace/safety-native-v3/benchmark/llama_pilot.py": "eb38d3918ec41fc43f1ebe7da2c91cbd3d458de501304adb8a7f13fcd5457650",
+    "benchmark/interactive.py": "bd3b36612046ab5f76f0c7c635006682d4562daba6016fd30f983f5a9fd20ea9",
+    "benchmark/evaluate.py": "74257f389655179c808b63e7aa49b07a9cf955b5e95dd89202a9cf3c0093b39c",
+    "benchmark/simulator.py": "b2b4025d069072c163fdffcc50301b94835f6089b109c2166d5b13703c211ed4",
+    "benchmark/run_agent.py": "785bd6bbe581a33c3ee7d17083dbf67b975c5c2a8bad4b9d665687928e76be24",
+    "benchmark/native_adapter.py": "d510c312155b59d0a475e564d86a9343ea4ac78210eb872e869d800e3c22304a"
+  },
+  "python": "3.12.3",
+  "dataset_review": "check individual review_status; not assumed approved"
+}

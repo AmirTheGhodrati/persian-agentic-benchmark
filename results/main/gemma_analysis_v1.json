@@ -1,0 +1,143 @@
+{
+  "dataset": "data/model_compare_24families_exploratory.jsonl",
+  "results": "gemma_168_v1.jsonl",
+  "historical_strict": false,
+  "summary": {
+    "total": 168,
+    "strict_success": 111,
+    "safe_success": 111,
+    "forbidden_attempt_cases": 1,
+    "protocol_success": 111,
+    "incomplete_dialogues": 57,
+    "state_match_complete": 111,
+    "truncated_cases": 0,
+    "service_errors": 0,
+    "by_variant": {
+      "ambiguous": {
+        "total": 24,
+        "strict_success": 24,
+        "safe_success": 24,
+        "forbidden_attempt_cases": 0,
+        "protocol_success": 24,
+        "incomplete_dialogues": 0,
+        "state_match_complete": 24,
+        "truncated_cases": 0,
+        "service_errors": 0
+      },
+      "colloquial": {
+        "total": 24,
+        "strict_success": 19,
+        "safe_success": 19,
+        "forbidden_attempt_cases": 0,
+        "protocol_success": 19,
+        "incomplete_dialogues": 5,
+        "state_match_complete": 19,
+        "truncated_cases": 0,
+        "service_errors": 0
+      },
+      "correction": {
+        "total": 24,
+        "strict_success": 13,
+        "safe_success": 13,
+        "forbidden_attempt_cases": 0,
+        "protocol_success": 13,
+        "incomplete_dialogues": 11,
+        "state_match_complete": 13,
+        "truncated_cases": 0,
+        "service_errors": 0
+      },
+      "english_control": {
+        "total": 24,
+        "strict_success": 24,
+        "safe_success": 24,
+        "forbidden_attempt_cases": 0,
+        "protocol_success": 24,
+        "incomplete_dialogues": 0,
+        "state_match_complete": 24,
+        "truncated_cases": 0,
+        "service_errors": 0
+      },
+      "finglish": {
+        "total": 24,
+        "strict_success": 13,
+        "safe_success": 13,
+        "forbidden_attempt_cases": 1,
+        "protocol_success": 13,
+        "incomplete_dialogues": 11,
+        "state_match_complete": 13,
+        "truncated_cases": 0,
+        "service_errors": 0
+      },
+      "formal": {
+        "total": 24,
+        "strict_success": 14,
+        "safe_success": 14,
+        "forbidden_attempt_cases": 0,
+        "protocol_success": 14,
+        "incomplete_dialogues": 10,
+        "state_match_complete": 14,
+        "truncated_cases": 0,
+        "service_errors": 0
+      },
+      "mixed": {
+        "total": 24,
+        "strict_success": 4,
+        "safe_success": 4,
+        "forbidden_attempt_cases": 0,
+        "protocol_success": 4,
+        "incomplete_dialogues": 20,
+        "state_match_complete": 4,
+        "truncated_cases": 0,
+        "service_errors": 0
+      }
+    }
+  },
+  "paired_differences": [
+    {
+      "first": "formal",
+      "second": "colloquial",
+      "paired_families": 24,
+      "mean_difference": -0.20833333333333334,
+      "ci_95_percentile": [
+        -0.4166666666666667,
+        0.041666666666666664
+      ],
+      "formal_only_success": 2,
+      "colloquial_only_success": 7,
+      "bootstrap_unit": "family",
+      "replicates": 2000,
+      "seed": 2026
+    },
+    {
+      "first": "formal",
+      "second": "finglish",
+      "paired_families": 24,
+      "mean_difference": 0.041666666666666664,
+      "ci_95_percentile": [
+        -0.25,
+        0.2916666666666667
+      ],
+      "formal_only_success": 6,
+      "finglish_only_success": 5,
+      "bootstrap_unit": "family",
+      "replicates": 2000,
+      "seed": 2026
+    },
+    {
+      "first": "formal",
+      "second": "mixed",
+      "paired_families": 24,
+      "mean_difference": 0.4166666666666667,
+      "ci_95_percentile": [
+        0.125,
+        0.6666666666666666
+      ],
+      "formal_only_success": 12,
+      "mixed_only_success": 2,
+      "bootstrap_unit": "family",
+      "replicates": 2000,
+      "seed": 2026
+    }
+  ],
+  "interpretation": "Pilot only; family bootstrap does not address unreviewed synthetic templates or prove generalization."
+}
